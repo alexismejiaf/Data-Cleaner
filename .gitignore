@@ -1,0 +1,15 @@
+# Data and document files
+*.docs
+*.doc
+*.docx
+*.csv
+*.md
+*.txt
+*.xlsx
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Local virtual environment
+.venv/
